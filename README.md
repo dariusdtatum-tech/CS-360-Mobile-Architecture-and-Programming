@@ -10,6 +10,7 @@ Portfolio repository for CS-360: Mobile Architecture and Programming. The center
 |---|---|
 | `DariusTatum_Option1_InventoryApp.zip` | Project Three Android Studio project archive containing the finalized UI layouts from Project Two, SQLite persistence, runtime `SEND_SMS` alerts, and instrumented tests. |
 | `DariusTatum_Option1_InventoryApp_LaunchPlan.docx` | Project Three App Launch Plan covering the Play Store listing, icon direction, Android version compatibility (`minSdk 24` to `targetSdk 37`), minimal permissions, and monetization plan. |
+| `DariusTatumOption1InventoryApp/` | Unzipped Android Studio project source (Java activities, SQLite helper, RecyclerView adapter, XML layouts, and tests) for browsing directly on GitHub. |
 
 ## Reflection
 

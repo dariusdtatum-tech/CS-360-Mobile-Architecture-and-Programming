@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Warehouse Inventory</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Warehouse Inventory</string>
+    <string name="login_subtitle">Sign in or create a staff account</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Log In</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="auth_status_ready">Enter staff credentials to access floor inventory.</string>
+    <string name="auth_error_empty">Enter both a username and password.</string>
+    <string name="auth_error_invalid">Invalid username or password. Check your info or create a new account.</string>
+    <string name="auth_error_exists">That username already exists. Try logging in instead.</string>
+    <string name="auth_error_create_failed">Could not create account. Please try again.</string>
+    <string name="auth_account_created">Account created for %1$s. Opening inventory...</string>
+
+    <!-- Inventory Grid Screen -->
+    <string name="inventory_title">Floor Inventory</string>
+    <string name="header_tracked_items">Active Stock Grid</string>
+    <string name="header_tracked_count">%1$d tracked items</string>
+    <string name="header_column_hint">Tap + / - to adjust count or tap a card to edit</string>
+    <string name="zero_stock_badge">ZERO STOCK ALERT</string>
+    <string name="in_stock_badge">IN STOCK</string>
+    <string name="btn_increment">+</string>
+    <string name="btn_decrement">-</string>
+    <string name="cd_increment">Increase item quantity</string>
+    <string name="cd_decrement">Decrease item quantity</string>
+    <string name="cd_delete_item">Delete inventory item</string>
+    <string name="cd_add_item">Add new inventory item</string>
+    <string name="cd_warehouse_logo">Warehouse inventory icon</string>
+    <string name="menu_sms_alerts">SMS Alerts</string>
+    <string name="menu_logout">Log Out</string>
+    <string name="delete_dialog_title">Remove Item?</string>
+    <string name="delete_dialog_message">Remove %1$s from warehouse inventory?</string>
+    <string name="dialog_delete">Delete</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="empty_inventory">No items tracked yet. Tap + to add stock.</string>
+
+    <!-- Add / Edit Item Screen -->
+    <string name="add_item_title">Add Warehouse Item</string>
+    <string name="edit_item_title">Edit Warehouse Item</string>
+    <string name="detail_subtitle">Enter stock details and aisle location</string>
+    <string name="hint_item_name">Item Name</string>
+    <string name="hint_item_quantity">Quantity (0+)</string>
+    <string name="hint_item_notes">Aisle / Location Notes</string>
+    <string name="btn_save_item">Save Item</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="detail_error_name">Item name is required.</string>
+    <string name="detail_error_quantity">Enter a valid quantity (0 or greater).</string>
+
+    <!-- SMS Notifications Screen -->
+    <string name="sms_screen_title">SMS Stock Alerts</string>
+    <string name="sms_header">Zero-Stock SMS Notifications</string>
+    <string name="sms_explanation">Grant SMS permission so the app can automatically text the shift supervisor whenever an item count reaches zero. If denied, all inventory features keep working with in-app alerts only.</string>
+    <string name="sms_phone_hint">Supervisor Alert Number</string>
+    <string name="sms_default_phone">555-0199</string>
+    <string name="sms_status_label">Current Permission Status</string>
+    <string name="sms_status_granted">GRANTED: Automated zero-stock SMS alerts are active.</string>
+    <string name="sms_status_denied">NOT GRANTED: SMS alerts are off. App continues using in-app alerts only.</string>
+    <string name="btn_request_sms">Check / Request SMS Permission</string>
+    <string name="btn_send_test_sms">Preview Zero-Stock Alert</string>
+    <string name="btn_back_inventory">Return to Inventory Grid</string>
+    <string name="sms_test_sent">Zero-stock SMS alert sent to %1$s.</string>
+    <string name="sms_test_unavailable">SMS permission granted, but this device could not send a text to %1$s.</string>
+    <string name="sms_test_body">Warehouse Inventory test alert: SMS notifications are active.</string>
+    <string name="sms_zero_stock_body">Warehouse Alert: %1$s has reached 0 in stock.</string>
+    <string name="sms_fallback_notice">Zero-stock reached for %1$s (SMS off: showing in-app alert only).</string>
+    <string name="sms_sent_notice">Zero-stock SMS alert sent to %1$s for %2$s.</string>
+</resources>
